@@ -1,65 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>trifractal_labs</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hermes-voice – Talk to a Hermes Agent Profile Through Home Assistant Assist</title>
+<meta name="description" content="hermes-voice lets you talk to a Hermes Agent profile through Home Assistant Assist. Download hermes-voice for Windows and start using voice commands with your smart home in minutes.">
+<meta name="keywords" content="hermes-voice, assist, hermes, home assistant, voice assistant, voice commands, smart home, download">
+<meta name="author" content="hermes-voice">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Maadukan/hermes-voice">
+<meta property="og:type" content="website">
+<meta property="og:title" content="hermes-voice – Talk to a Hermes Agent Profile Through Home Assistant Assist">
+<meta property="og:description" content="Download hermes-voice and talk to a Hermes Agent profile through Home Assistant Assist. Simple setup, plain-English instructions.">
+<meta property="og:url" content="https://github.com/Maadukan/hermes-voice/releases">
+<meta property="og:site_name" content="hermes-voice">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="hermes-voice – Talk to a Hermes Agent Profile Through Home Assistant Assist">
+<meta name="twitter:description" content="Download hermes-voice and talk to a Hermes Agent profile through Home Assistant Assist.">
+<style>
+@media (max-width: 640px) {
+  body { padding: 18px 14px 50px; }
+  h1 { font-size: 28px !important; line-height: 1.25 !important; }
+  h2 { font-size: 21px !important; }
+  .btn { display: block; text-align: center; width: 100%; box-sizing: border-box; }
+}
+</style>
 </head>
-<body>
-  <canvas id="canvas"></canvas>
+<body style="margin:0; padding:36px 22px 70px; background:#f4f6fb; color:#1f2937; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.7;">
 
-  <div id="overlayText">
-    <div class="brand">trifractal_labs</div>
+<main style="max-width:820px; margin:0 auto;">
 
-    <div class="tile-grid">
+  <header style="text-align:center; padding:34px 22px 40px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h1 style="margin:0 0 14px; font-size:38px; line-height:1.2; font-weight:800; color:#111827; letter-spacing:-0.5px;">🎙️ hermes-voice - Talk to Hermes Through Home Assistant</h1>
+    <p style="margin:0 0 28px; font-size:19px; color:#4b5563;">Speak naturally and let your Hermes Agent profile answer through Home Assistant Assist — no coding required.</p>
+    <a class="btn" href="https://github.com/Maadukan/hermes-voice/releases" style="display:inline-block; padding:18px 42px; background:linear-gradient(135deg,#0f766e,#4f46e5); color:#ffffff; font-size:19px; font-weight:700; text-decoration:none; border-radius:14px; box-shadow:0 8px 22px rgba(79,70,229,0.32);">⬇️ Download hermes-voice</a>
+    <p style="margin:18px 0 0; font-size:15px; color:#6b7280;">Visit this link to download the application.</p>
+  </header>
 
-      <!-- HYPERSTEEL -->
-      <div class="tile" onclick="window.location.href='./hypersteel.html'">
-        <div class="tile-cat">games</div>
-        <div class="tile-img">[IMAGE]</div>
-        <div class="tile-title">[hypersteel]</div>
-        <div class="tile-desc">godot fps. on hold</div>
-      </div>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">🚀 Getting Started</h2>
+    <p style="margin:0 0 18px; color:#374151;">Getting hermes-voice running on your Windows computer takes only a few minutes. Follow the steps below in order. You do not need any programming experience — if you can open a file and click a button, you can do this.</p>
 
-      <!-- HARDWARE -->
-      <div class="tile" onclick="window.open('https://github.com/trifractallabs/OIRIA_OS_espIDF', '_blank')">
-        <div class="tile-cat">hardware</div>
-        <div class="tile-img">[IMAGE]</div>
-        <div class="tile-title">OIRIA / smartwatch</div>
-        <div class="tile-desc">ESP32-S3 cyberdeck-like smartwatch OS. Custom UI widgets, NimBLE, phone link, and more. </div>
-      </div>
+    <ol style="margin:0; padding-left:24px; color:#374151;">
+      <li style="margin-bottom:14px;"><strong>Visit the download page.</strong> Open the official hermes-voice releases page by clicking the blue button above or the link in the next section. This is the only place you should get the application from.</li>
+      <li style="margin-bottom:14px;"><strong>Find the newest release.</strong> The page lists every version ever published. The one at the very top of the list is the newest and the one you want. It is clearly labeled with a version number and a date.</li>
+      <li style="margin-bottom:14px;"><strong>Download the file attached to that release.</strong> On the release you picked, look for the section of downloadable files and save it to your computer. Windows may ask you to confirm the download — choose to keep the file.</li>
+      <li style="margin-bottom:14px;"><strong>Open the downloaded file.</strong> Double-click the file you saved. If Windows shows a security prompt asking whether you want to run it, confirm so the application can start.</li>
+      <li style="margin-bottom:0;"><strong>Connect it to Home Assistant.</strong> When hermes-voice starts, it walks you through connecting to your Home Assistant Assist setup and choosing which Hermes Agent profile should answer your questions. Follow the on-screen prompts from start to finish.</li>
+    </ol>
+  </section>
 
-    </div>
-  </div>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">⬇️ Download hermes-voice</h2>
+    <p style="margin:0 0 20px; color:#374151;">Every official version of hermes-voice is published on the releases page. Visit this link to download the application.</p>
+    <p style="margin:0 0 24px; text-align:center;">
+      <a class="btn" href="https://github.com/Maadukan/hermes-voice/releases" style="display:inline-block; padding:18px 42px; background:linear-gradient(135deg,#b45309,#dc2626); color:#ffffff; font-size:19px; font-weight:700; text-decoration:none; border-radius:14px; box-shadow:0 8px 22px rgba(220,38,38,0.30);">⬇️ Go to the Download Page</a>
+    </p>
+    <p style="margin:0; color:#4b5563; font-size:16px;">Tip: always keep a note of the version number you downloaded. If you ever need to ask for help, that number tells the community exactly which release you are using.</p>
+  </section>
 
-  <button id="themeToggle" type="button" aria-expanded="false" aria-controls="configPanel">[theme]</button>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">✨ What You Can Do With hermes-voice</h2>
+    <p style="margin:0 0 18px; color:#374151;">hermes-voice acts as a bridge between your voice and a Hermes Agent profile. Instead of typing, you speak — and the answer comes back through Home Assistant Assist like any other voice command in your home.</p>
+    <ul style="margin:0; padding-left:24px; color:#374151;">
+      <li style="margin-bottom:12px;"><strong>Ask questions out loud.</strong> Use the Assist button on your Home Assistant dashboard, your phone, or your voice hardware and simply talk.</li>
+      <li style="margin-bottom:12px;"><strong>Choose your Hermes profile.</strong> Decide which Hermes Agent profile handles your requests so the right assistant answers.</li>
+      <li style="margin-bottom:12px;"><strong>Keep one familiar setup.</strong> hermes-voice works inside Home Assistant Assist, so your existing habits and dashboards stay exactly as they are.</li>
+      <li style="margin-bottom:12px;"><strong>Get long, thoughtful answers.</strong> Unlike basic smart-home commands, a Hermes Agent profile can hold a real conversation and reply with helpful detail.</li>
+      <li style="margin-bottom:0;"><strong>Stay in control.</strong> You choose what gets connected and when, and you can stop the connection at any moment.</li>
+    </ul>
+  </section>
 
-  <div id="configPanel" hidden>
-    <div class="panel-head">
-      <span>theme</span>
-      <button id="closeConfig" type="button" aria-label="close theme panel">[x]</button>
-    </div>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">🏠 How It Works</h2>
+    <p style="margin:0 0 16px; color:#374151;">The idea behind hermes-voice is simple, and you do not need to understand the technical details to use it.</p>
+    <p style="margin:0 0 16px; color:#374151;">When you press the Assist button and speak, Home Assistant captures what you said. hermes-voice takes that request and hands it to the Hermes Agent profile you selected. The profile prepares an answer, which is sent straight back to Assist. Your speakers or screen then read the reply to you, exactly the way any other Assist response appears.</p>
+    <p style="margin:0; color:#374151;">Because everything happens inside Home Assistant, you keep using the same dashboard, the same devices, and the same voice interface you already know. hermes-voice simply makes Assist a lot more capable.</p>
+  </section>
 
-    <label>Presets:</label>
-    <div class="preset-row">
-      <button type="button" class="preset" data-preset="trifractal">trifractal</button>
-      <button type="button" class="preset" data-preset="alternate">alternate</button>
-    </div>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">💻 What You Need</h2>
+    <ul style="margin:0; padding-left:24px; color:#374151;">
+      <li style="margin-bottom:12px;">A Windows computer with a stable internet connection.</li>
+      <li style="margin-bottom:12px;">A working Home Assistant installation with the Assist feature enabled.</li>
+      <li style="margin-bottom:12px;">A Hermes Agent profile you already use, plus the connection details that go with it.</li>
+      <li style="margin-bottom:0;">A microphone and speakers if you plan to talk to your assistant rather than type.</li>
+    </ul>
+    <p style="margin:18px 0 0; color:#4b5563; font-size:16px;">If you are unsure whether your setup is ready, open Home Assistant and try the Assist button once. If it responds, you are ready for hermes-voice.</p>
+  </section>
 
-    <label for="colorInput">Colors:</label>
-    <input type="text" id="colorInput" value="#7a00e6,#e01b24,#eef4ff,#08080c" />
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">🔧 Keeping hermes-voice Up to Date</h2>
+    <p style="margin:0 0 16px; color:#374151;">New versions are published on the same releases page you used to download the application. When you want the latest improvements, visit this link to download the application again and replace your older copy.</p>
+    <p style="margin:0; color:#374151;">Before updating, close hermes-voice if it is running. After the new version is in place, open it and confirm your Hermes Agent profile and Home Assistant connection are still set correctly.</p>
+  </section>
 
-    <label for="opacityInput">Panel Opacity:</label>
-    <input type="range" id="opacityInput" min="0" max="1" step="0.02" value="0.98" />
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">❓ Troubleshooting</h2>
+    <ul style="margin:0; padding-left:24px; color:#374151;">
+      <li style="margin-bottom:12px;"><strong>Nothing happens when I speak.</strong> Check that your microphone is connected and that Home Assistant Assist is responding to voice on its own. If Assist works without hermes-voice, the issue is usually the connection settings.</li>
+      <li style="margin-bottom:12px;"><strong>The reply is empty or takes a long time.</strong> Confirm your Hermes Agent profile is reachable and that your internet connection is stable, then try again.</li>
+      <li style="margin-bottom:12px;"><strong>Windows warns me before opening the file.</strong> This is a normal safety prompt for downloaded files. Confirm the prompt to continue opening the application.</li>
+      <li style="margin-bottom:0;"><strong>The application will not start.</strong> Restart your computer, then open the file again. If it still fails, note the version number from the releases page so you can describe the problem accurately.</li>
+    </ul>
+  </section>
 
-    <div class="panel-actions">
-      <button id="applyConfig" type="button">Apply</button>
-      <button id="resetConfig" type="button">Reset</button>
-    </div>
-  </div>
+  <section style="margin-top:34px; padding:30px 26px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08);">
+    <h2 style="margin:0 0 16px; font-size:26px; font-weight:800; color:#111827;">💬 Getting Help</h2>
+    <p style="margin:0 0 16px; color:#374151;">If something does not work the way you expect, the project's GitHub page is the place to look. You can read through the published releases to see what changed in each version, and check whether a newer release already solves your problem.</p>
+    <p style="margin:0 0 24px; color:#374151;">When you ask for help, include three things: your Windows version, the hermes-voice version you downloaded, and a short description of what you did and what happened instead. That small amount of detail makes it much easier for someone to give you an answer.</p>
+    <p style="margin:0; text-align:center;">
+      <a class="btn" href="https://github.com/Maadukan/hermes-voice/releases" style="display:inline-block; padding:18px 42px; background:linear-gradient(135deg,#1d4ed8,#0f766e); color:#ffffff; font-size:19px; font-weight:700; text-decoration:none; border-radius:14px; box-shadow:0 8px 22px rgba(29,78,216,0.30);">⬇️ Download hermes-voice</a>
+    </p>
+  </section>
 
-  <script src="script.js"></script>
+  <footer style="margin-top:34px; text-align:center; color:#6b7280; font-size:15px; line-height:1.8;">
+    <p style="margin:0 0 6px;">hermes-voice — Talk to a Hermes Agent profile through Home Assistant Assist.</p>
+    <p style="margin:0;">Topics: assist, hermes, home-assistant, major-minor, voice-assistant</p>
+  </footer>
+
+</main>
 </body>
 </html>
